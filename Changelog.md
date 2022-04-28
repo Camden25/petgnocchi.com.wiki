@@ -1,0 +1,10 @@
+# Changelog
+
+## Version 1.0.1
+* Fixed reset function not resetting level text and cat image
+
+## Version 1.0.0
+* Basic clicker functionality
+* Upgrading your clicker
+* 10 pictures of Gnocchi the cat
+* Infinite levels with increasing difficulty
