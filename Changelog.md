@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 1.1.0
+* Added a link to the wiki
+
 ## Version 1.0.1
 * Fixed reset function not resetting level text and cat image
 
