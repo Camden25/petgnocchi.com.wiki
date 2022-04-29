@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 1.2.0
+* Added 4 more cat pictures
+* Added a version number
+* Moved wiki link
+* Adjusted website spacing
+
 ## Version 1.1.1
 * Major JS refactoring but no frontend changes
 
