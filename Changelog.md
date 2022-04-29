@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 1.1.1
+* Major JS refactoring but no frontend changes
+
 ## Version 1.1.0
 * Added a link to the wiki
 
