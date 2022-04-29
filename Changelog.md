@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 1.2.1
+* Fixed size and distance from the edge for wiki link and version number
+
 ## Version 1.2.0
 * Added 4 more cat pictures
 * Added a version number
