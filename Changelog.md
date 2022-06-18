@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 1.3.0
+* Recolored the whole website
+* Changed pet button and upgrade button from on click to event listeners
+* Added effect when clicking the pet button that spawns meow or purr text
+* Pictures are randomized past the final picture
+
 ## Version 1.2.1
 * Fixed the size and distance from the edge for wiki link and version number
 
